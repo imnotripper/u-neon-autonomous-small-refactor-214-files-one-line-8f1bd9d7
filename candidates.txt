@@ -1,0 +1,15 @@
+CANDIDATES — Small Refactor, 214 Files, One Line
+(all one line, max 140 chars; lengths in brackets)
+
+1. [71] refactor: simplify module layout (214 files changed, 0 apologies given)
+2. [64] small refactor: touched 214 files, broke nothing I will admit to
+3. [63] chore: minor cleanup, 214 files, please do not look at the diff
+4. [48] refactor: renamed one thing, 214 files disagreed
+5. [77] small refactor (214 files): the function is now 3 lines and the diff is 4,000
+6. [58] fix: tidy up imports — 214 files, 0 tests, full confidence
+7. [58] WINNER — refactor: moved a comma, 214 files came along for the ride
+8. [74] chore: small refactor, 214 files changed, reverting is a team exercise now
+9. [71] refactor: simplified the codebase (deleted nothing, touched everything)
+10. [90] small refactor: 214 files, one variable renamed, my commit message is the only honest part
+
+WINNER: #7
